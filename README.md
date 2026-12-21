@@ -2,6 +2,8 @@
 
 # Samba MCP
 
+[![mcptry](https://mcptry.com/badge/com.sambahq/mcp)](https://mcptry.com/servers/com.sambahq/mcp)
+
 Run your tour business from your AI tools.
 
 Samba MCP connects Claude, ChatGPT and other MCP clients to [Samba](https://www.sambahq.com), the booking and payments system for tour and activity businesses. Operators ask questions in plain language and get answers from their live Samba data: a chart of this season's bookings and revenue, the balances due in the next two weeks and the installments that failed, tomorrow's participant list with missing medical forms, or seats left on every departure.
