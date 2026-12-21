@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sambahq/mcp",
+  "title": "Samba",
+  "description": "Ask Claude or ChatGPT about your tour bookings, payments, balances due and departures.",
+  "websiteUrl": "https://www.sambahq.com/features/ai-connector",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sambahq.com"
+    }
+  ]
+}

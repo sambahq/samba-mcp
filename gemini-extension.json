@@ -1,0 +1,10 @@
+{
+  "name": "samba",
+  "version": "1.0.0",
+  "description": "Connect Claude, ChatGPT and other MCP clients to Samba. Get reports, balances due and departure lists for your tour business in the chat.",
+  "mcpServers": {
+    "samba": {
+      "httpUrl": "https://mcp.sambahq.com"
+    }
+  }
+}

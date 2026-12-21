@@ -1,0 +1,15 @@
+{
+  "name": "samba",
+  "description": "The Samba plugin for Claude Code, from the booking and payments system for tour and activity businesses.",
+  "owner": {
+    "name": "Samba",
+    "email": "hello@sambahq.com"
+  },
+  "plugins": [
+    {
+      "name": "samba",
+      "source": "./",
+      "description": "Connect Claude, ChatGPT and other MCP clients to Samba. Get reports, balances due and departure lists for your tour business in the chat."
+    }
+  ]
+}
