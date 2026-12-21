@@ -1,0 +1,31 @@
+{
+  "name": "samba",
+  "version": "1.0.0",
+  "description": "Connect Claude, ChatGPT and other MCP clients to Samba. Get reports, balances due and departure lists for your tour business in the chat.",
+  "author": {
+    "name": "Samba",
+    "email": "hello@sambahq.com",
+    "url": "https://www.sambahq.com"
+  },
+  "homepage": "https://www.sambahq.com/features/ai-connector",
+  "repository": "https://github.com/sambahq/samba-mcp",
+  "icon": "./assets/icon-512.png",
+  "privacyPolicyUrl": "https://www.sambahq.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "oauth",
+    "model-context-protocol",
+    "claude",
+    "chatgpt",
+    "ai-assistant",
+    "tour-operators",
+    "activity-operators",
+    "booking",
+    "travel",
+    "payments",
+    "reports"
+  ]
+}
