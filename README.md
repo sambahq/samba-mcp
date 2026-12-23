@@ -2,6 +2,8 @@
 
 # Samba MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sambahq-samba-mcp-a597d20c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sambahq-samba-mcp-a597d20c)
+
 [![mcptry](https://mcptry.com/badge/com.sambahq/mcp)](https://mcptry.com/servers/com.sambahq/mcp)
 
 Run your tour business from your AI tools.
